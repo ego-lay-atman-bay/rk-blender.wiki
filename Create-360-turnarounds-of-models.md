@@ -13,13 +13,13 @@ These instructions will assume you have already installed the extension, and you
 
     ![image](https://github.com/user-attachments/assets/dd0158ce-b4f1-4988-892a-b78e623ae5d1)
 
-4. Make sure the **Object** object is selected. It should be selected by default after importing the model.
+4. Make sure the pony object is selected. It should be selected by default after importing the model.
 
-    ![image](https://github.com/user-attachments/assets/ce58d8ea-c5bb-475b-995a-4aa321dfae6a)
+    ![image](https://github.com/user-attachments/assets/06ab6b84-bef2-4465-bc09-b1f2d0a2b9a1)
 
 5. In the **Object** menu, set the XYZ scale to 0.1
 
-    ![image](https://github.com/user-attachments/assets/0f512a45-fd9d-480d-9ca2-f64367a4665e)
+    ![image](https://github.com/user-attachments/assets/8ac35282-750e-4e60-b5e5-6fcc1d1b6c49)
 
 6. Paste this into the Z rotation input
     ```
@@ -29,9 +29,9 @@ These instructions will assume you have already installed the extension, and you
 
     Note that after you enter this in, the `#` will disappear when you click into it again. This means that if you're going to paste it in again, remove the `#` at the beginning, otherwise it will not do anything.
 
-7. In the **Scene Collection**, expand the **Object** and click on the eye and camera on the objects named "eyes_frown", "eyes_happy", and "eyes_shut" (unless you want to render with a different eye expression).
+7. In the **Scene Collection**, expand the pony object and click on the eye and camera on the objects named "eyes_frown", "eyes_happy", and "eyes_shut" (unless you want to render with a different eye expression). Tip: the eye makes the mesh visible in the workspace, but the camera makes it visible in the render.
 
-    ![image](https://github.com/user-attachments/assets/bbb879a1-98e9-463d-a9e4-1a74a1902738)
+    ![image](https://github.com/user-attachments/assets/97f9f04d-3152-4b78-9d22-41ce22476c26)
 
     If you're using a model that has multiple outfits, you may have to do this for all the other outfit objects as well.
 
